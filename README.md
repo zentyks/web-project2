@@ -14,7 +14,7 @@
 - **JavaScript (ES6+)** — работа с `fetch`, `async/await`, `localStorage` и обновление DOM (`app.js`).
 - **DummyJSON Quotes API** (`https://dummyjson.com/quotes/random`) — источник случайных цитат.
 
-##Установка и запуск
+## Установка и запуск
 
 1. Скачайте файлы проекта (`index.html`, `style.css`, `app.js`) в одну папку или склонируйте репозиторий:
    ```bash
