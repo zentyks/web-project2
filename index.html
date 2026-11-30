@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Quote Generator</h1>
+    <p class="subtitle">Случайные цитаты через REST API</p>
+
+    <section class="quote-card">
+      <p id="quoteText" class="quote-text">Загрузка цитаты...</p>
+      <p id="quoteAuthor" class="quote-author"></p>
+
+      <div class="actions">
+        <button id="newBtn" class="btn-primary">Новая цитата</button>
+        <button id="saveBtn" class="btn-secondary">В избранное</button>
+      </div>
+    </section>
+
+    <section class="favorites">
+      <h2>Избранное (<span id="favCount">0</span>)</h2>
+      <ul id="favList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
