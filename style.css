@@ -149,3 +149,10 @@ button:hover {
     font-size: 18px;
   }
 }
+.quote-author {
+  cursor: pointer;
+}
+
+.quote-author:hover {
+  text-decoration: underline;
+}
